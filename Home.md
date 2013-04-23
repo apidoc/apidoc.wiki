@@ -8,3 +8,4 @@ Short future ToDo-List:
 * Parameter enhancement:
   * Markdown integration in multiline Descriptions
   * Include or reference of big example files (clearer reduced source code)
+* Simple q&d call of API-Methods from generated documentation (but not 100% sure about that)
