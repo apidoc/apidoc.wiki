@@ -2,10 +2,13 @@ Welcome to the apiDoc wiki!
 
 Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 
+[Changelog is here](https://github.com/apidoc/apidoc/blob/master/CHANGELOG.md)
+
 Short future ToDo-List:
-* Optional Return Status Codes (https://github.com/apidoc/apidoc/issues/4)
-* Code Review
+* Fix: sorting "compare with prevoius" list is wrong.
 * Parameter enhancement:
   * Markdown integration in multiline Descriptions
   * Include or reference of big example files (clearer reduced source code)
 * Simple call of API-Methods from generated documentation (but iam not 100% sure about that)
+* Code Review
+* Check if @apiParamTitle should be global function or local with versioning, at the moment it is global.
