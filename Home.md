@@ -12,3 +12,5 @@ Short future ToDo-List:
 * Simple call of API-Methods from generated documentation (but iam not 100% sure about that)
 * Code Review
 * Check if @apiParamTitle should be global function or local with versioning, at the moment it is global.
+* Improve Template
+* Multiple Structure usage
