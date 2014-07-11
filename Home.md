@@ -21,5 +21,5 @@ Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 **ToDo: Improve Template**
 * Better navigation for many navpoints
 * Parameter enhancement:
-  * Markdown integration in multiline Descriptions
+  * :ok: ~~Markdown integration in multiline Descriptions~~
   * Include or reference of big example files (clearer reduced source code)
