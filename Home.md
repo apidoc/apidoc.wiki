@@ -17,6 +17,7 @@ Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 * Simplify define and usage of structures, only one define and usage is necessary:
   * @apiDefineStructure, @apiDefineErrorStructure, @apiDefineSuccessStructure -> @apiDefineStructure
   * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiStructure
+* Role based parameters and return data (for admins, for endusers)
 
 **ToDo: Improve Template**
 * Better navigation for many navpoints
