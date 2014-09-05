@@ -10,7 +10,7 @@ Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
 * Remove: package.js apidoc entries (not needed if `@apiDocument` is implemented)
 * Fix: sorting "compare with prevoius" list is wrong.
-* Simple call of API-Methods from generated documentation (but iam not 100% sure about that)
+* :ok: ~~Simple call of API-Methods from generated documentation (but iam not 100% sure about that)~~
 * Code Review
 * Check if `@apiParamTitle` should be global function or local with versioning, at the moment it is global
 * Multiple Structure usage
