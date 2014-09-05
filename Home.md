@@ -5,7 +5,7 @@ Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 [Changelog is here](https://github.com/apidoc/apidoc/blob/master/CHANGELOG.md)
 
 **ToDo: Functionality**
-* Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template
+* :ok: ~~Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template~~
 * Add `@apiDocument {(before|after}:group} [Nav-Title] Description`
 * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
 * Remove: package.js apidoc entries (not needed if `@apiDocument` is implemented)
