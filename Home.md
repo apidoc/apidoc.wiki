@@ -13,7 +13,7 @@ Visit [http://apidocjs.com](http://apidocjs.com) for docs and examples.
 * :ok: ~~Simple call of API-Methods from generated documentation (but iam not 100% sure about that)~~
 * Code Review
 * Check if `@apiParamTitle` should be global function or local with versioning, at the moment it is global
-* Multiple Structure usage
+* :ok: ~~Multiple Structure usage~~
 * Simplify define and usage of structures, only one define and usage is necessary:
   * @apiDefineStructure, @apiDefineErrorStructure, @apiDefineSuccessStructure -> @apiDefineStructure
   * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiStructure
