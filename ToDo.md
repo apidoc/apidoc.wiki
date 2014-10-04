@@ -1,4 +1,4 @@
-## Functionality
+# Functionality
 * :ok: ~~Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template~~
 * Add `@apiDocument {(before|after}:group} [Nav-Title] Description`
 * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
@@ -13,7 +13,8 @@
   * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiStructure
 * Role based parameters and return data (for admins, for endusers)
 
-## Improve Template
+
+# Improve Template
 * Better navigation for many navpoints
 * Parameter enhancement:
   * :ok: ~~Markdown integration in multiline Descriptions~~
