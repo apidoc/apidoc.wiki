@@ -1,6 +1,6 @@
 ## Template
 
-Replace current handlebar template: handle the complexer documentation with it's functionality (compare, optional data, sorting, ...) more then an application than as a simple output template.
+Replace current handlebar template: handle the complexer documentation with its functionality (compare, optional data, sorting, ...) more then an application than as a simple output template.
 
 # Plugin
 
