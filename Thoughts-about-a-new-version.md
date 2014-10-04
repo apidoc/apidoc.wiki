@@ -56,3 +56,8 @@ Separate module.
 Extend the automatic tests. Not only a simple data output test should be implemented (error-prone and hard to control).
 
 Implement the small test cases that are used to understand the problems from the issues as a part of the default tests.
+
+
+# Documentation
+
+A new responsive website with a clean usage and findability for the api-functions.
