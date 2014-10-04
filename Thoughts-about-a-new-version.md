@@ -2,7 +2,7 @@
 
 apiDoc 0.x has grown with its functions, so that i think we are now at the point where complete parts must be reimplemented.
 
-In the issue- and todo-list are many points, that could not so easy included in the current state.
+In the issue- and todo-list are many points, that could not so easy included in the current state. That is why some issues are opened since a long time.
 
 I would like to use the opportunity and assemble here informations for the new version.
 
