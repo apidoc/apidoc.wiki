@@ -9,8 +9,8 @@
 * Check if `@apiParamTitle` should be global function or local with versioning, at the moment it is global
 * :ok: ~~Multiple Structure usage~~
 * Simplify define and usage of structures, only one define and usage is necessary:
-  * @apiDefineStructure, @apiDefineErrorStructure, @apiDefineSuccessStructure -> @apiDefineStructure
-  * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiStructure
+  * @apiDefineStructure, @apiDefineErrorStructure, @apiDefineSuccessStructure -> @apiDefine
+  * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiUse
 * Role based parameters and return data (for admins, for endusers)
 * Simplify @apiName and @apiGroup with autofill from @api
 
