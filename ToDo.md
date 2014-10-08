@@ -12,6 +12,7 @@
   * @apiDefineStructure, @apiDefineErrorStructure, @apiDefineSuccessStructure -> @apiDefineStructure
   * @apiStructure, @apiErrorStructure, @apiSuccessStructure -> @apiStructure
 * Role based parameters and return data (for admins, for endusers)
+* Simplify @apiName and @apiGroup with autofill from @api
 
 
 # Improve Template
