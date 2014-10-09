@@ -1,4 +1,6 @@
 # Functionality
+* Ouput a warning onduplicate @apiName
+* Revisit silent / verbose CLI parameter, default output should show only needed informations
 * :ok: ~~Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template~~
 * Add `@apiDocument {(before|after}:group} [Nav-Title] Description`
 * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
