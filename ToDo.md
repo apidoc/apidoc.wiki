@@ -1,4 +1,5 @@
 # Functionality
+* Think about adding `@apiSuccessDescription` and `@apiErrorDescription` [#138](https://github.com/apidoc/apidoc/issues/138)
 * Add `apiAuthor` (local) and/or global setting in `apidoc.json`
 * Ouput a warning onduplicate `@apiName`
 * Revisit silent / verbose CLI parameter, default output should show only needed informations
