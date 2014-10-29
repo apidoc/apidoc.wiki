@@ -1,4 +1,5 @@
 # Functionality
+* ADD response headers e.g. `@apiSuccessHeader (Success 201) {type} fieldname Some text.` [#139](https://github.com/apidoc/apidoc/issues/139)
 * Think about adding `@apiSuccessDescription` and `@apiErrorDescription` [#138](https://github.com/apidoc/apidoc/issues/138)
 * Add `apiAuthor` (local) and/or global setting in `apidoc.json`
 * Ouput a warning onduplicate `@apiName`
