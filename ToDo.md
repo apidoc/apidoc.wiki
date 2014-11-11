@@ -20,6 +20,8 @@
 * Role based parameters and return data (for admins, for endusers)
 * Simplify @apiName and @apiGroup with autofill from @api
 
+# Parser
+* Check to replace parser engine with [jison](https://github.com/zaach/jison)
 
 # Improve Template
 * Better navigation for many navpoints
