@@ -4,7 +4,7 @@
 * Think about adding `@apiSuccessDescription` and `@apiErrorDescription` [#138](https://github.com/apidoc/apidoc/issues/138)
 * Add `apiAuthor` (local) and/or global setting in `apidoc.json`
 * Ouput a warning on duplicate `@apiName`
-* ~~Revisit silent / verbose CLI parameter, default output should show only needed informations~~
+* :ok: ~~Revisit silent / verbose CLI parameter, default output should show only needed informations~~
 * :ok: ~~Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template~~
 * Add `@apiDocument {(before|after}:group} [Nav-Title] Description`
 * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
