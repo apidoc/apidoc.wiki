@@ -13,7 +13,6 @@
 
 * Fix: sorting "compare with prevoius" list is wrong.
 * :ok: ~~Simple call of API-Methods from generated documentation (but iam not 100% sure about that)~~
-* Code Review
 * :ok: ~~Check if `@apiParamTitle` should be global function or local with versioning, at the moment it is global~~
 * :ok: ~~Multiple Structure usage~~
 * :ok: ~~Simplify define and usage of structures~~
