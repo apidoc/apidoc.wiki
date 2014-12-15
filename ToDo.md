@@ -7,9 +7,9 @@
 * :ok: ~~Revisit silent / verbose CLI parameter, default output should show only needed informations~~
 * :ok: ~~Extend `@apiExample` with an optional type (e.g. JS, CURL, Ruby, ...) and add different views in the template~~
 * :no_entry_sign: ~~Add `@apiDocument {(before|after}:group} [Nav-Title] Description`.~~
-* Extend apidoc.json to include other files in navigation.
-  * Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
-    * check https://github.com/gajus/gitdown
+  * Extend apidoc.json to include other files in navigation.
+* Add ability for file inclusion in all Description fields, e.g. `@./dir/file.md`
+  * check https://github.com/gajus/gitdown
 
 * Fix: sorting "compare with prevoius" list is wrong.
 * :ok: ~~Simple call of API-Methods from generated documentation (but iam not 100% sure about that)~~
