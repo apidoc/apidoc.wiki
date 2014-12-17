@@ -1,4 +1,5 @@
 # Functionality
+* Ajax-File-Loading @apiSuccessExample json file://response.json
 * Think about `@apiChangelog`[#141](https://github.com/apidoc/apidoc/issues/141)
 * ADD response headers e.g. `@apiSuccessHeader (Success 201) {type} fieldname Some text.` [#139](https://github.com/apidoc/apidoc/issues/139)
 * Think about adding `@apiSuccessDescription` and `@apiErrorDescription` [#138](https://github.com/apidoc/apidoc/issues/138)
