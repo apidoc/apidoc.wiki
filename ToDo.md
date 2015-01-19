@@ -1,4 +1,5 @@
 # Functionality
+* Add @apiDeprecated
 * Allow multiple comments blocks, not only one per method (for in-code documentation)
 * Ajax-File-Loading @apiSuccessExample json file://response.json
 * Think about `@apiChangelog`[#141](https://github.com/apidoc/apidoc/issues/141)
