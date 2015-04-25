@@ -1,4 +1,5 @@
 # Functionality
+* Add split api-data and dynamic loading.
 * Add @apiDeprecated
 * Allow multiple comments blocks, not only one per method (for in-code documentation)
 * Ajax-File-Loading @apiSuccessExample json file://response.json
