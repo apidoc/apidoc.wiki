@@ -1,4 +1,5 @@
 # Functionality
+* Warning on wrong input file encoding.
 * Multi inheritance [#194](https://github.com/apidoc/apidoc/issues/194)
 * Add split api-data and dynamic loading.
 * Add @apiDeprecated
