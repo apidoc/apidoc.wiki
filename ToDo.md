@@ -1,4 +1,5 @@
 # Functionality
+* Add an option to parse only the specific folder without subfolder.
 * Classmap, to select which methods should be documented.
 * Warning on wrong input file encoding.
 * Multi inheritance [#194](https://github.com/apidoc/apidoc/issues/194)
