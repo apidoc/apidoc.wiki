@@ -1,4 +1,5 @@
 # Functionality
+* Keep order of inherited fields https://github.com/apidoc/apidoc/issues/333
 * Allow direct packageInfo insertion https://github.com/apidoc/grunt-apidoc/issues/18
 * Add an option to parse only the specific folder without subfolder.
 * Classmap, to select which methods should be documented.
