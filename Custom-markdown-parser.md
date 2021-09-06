@@ -1,4 +1,4 @@
-# Custom markdown Parser
+## Description
 
 By default apiDoc uses [markdown-it](https://github.com/markdown-it/markdown-it) Markdown Parser.
 
